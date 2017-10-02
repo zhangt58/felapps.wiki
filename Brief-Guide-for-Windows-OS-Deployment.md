@@ -5,3 +5,4 @@
 **Note:**
 1. Be sure to check *Add python.exe to Path* in step 2 when installing Python, that way, `python` could be invoked in Terminal;
 2. Do not change the installation paths, use recommended ones;
+3. `felformula.py` should be able to located by searching in START menu.
