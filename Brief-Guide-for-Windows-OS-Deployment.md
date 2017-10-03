@@ -1,4 +1,12 @@
 1. Download all files in [felapps4win32](https://github.com/archman/felapps/blob/win32/felapps4win32/), and put together into one local folder;
+* [felformula.py](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/felformula.py)
+* [get-pip.py](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/get-pip.py)
+* [install-win32.bat](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/install-win32.bat)
+* [numpy-1.13.3+mkl-cp27-cp27m-win32.whl](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/numpy-1.13.3%2Bmkl-cp27-cp27m-win32.whl)
+* [scipy-0.19.1-cp27-cp27m-win32.whl](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/scipy-0.19.1-cp27-cp27m-win32.whl)
+* [python-2.7.14.msi](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/python-2.7.14.msi)
+* [wxPython3.0-win32-3.0.2.0-py27.exe](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/wxPython3.0-win32-3.0.2.0-py27.exe)
+
 2. Start installation process by double clicking `install_win32.bat`.
 3. Double click `felformula.py` to start application, shortcut could be created by `Right Click -> Send to -> Desktop (create shortcut)`.
 
