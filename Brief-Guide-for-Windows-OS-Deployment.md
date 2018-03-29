@@ -1,7 +1,7 @@
 1. Download all files in [felapps4win32](https://github.com/archman/felapps/blob/win32/felapps4win32/), and put together into one local folder;
 * [felformula.py](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/felformula.py)
 * [get-pip.py](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/get-pip.py)
-* [install_win32.bat](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/install_win32.bat)
+* [install_felapps.bat](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/install_felapps.bat)
 * [numpy-1.13.3+mkl-cp27-cp27m-win32.whl](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/numpy-1.13.3%2Bmkl-cp27-cp27m-win32.whl)
 * [scipy-0.19.1-cp27-cp27m-win32.whl](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/scipy-0.19.1-cp27-cp27m-win32.whl)
 * [python-2.7.14.msi](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/python-2.7.14.msi)
