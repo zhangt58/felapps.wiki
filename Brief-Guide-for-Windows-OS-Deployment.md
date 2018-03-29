@@ -15,6 +15,6 @@
 2. Do not change the installation paths, use recommended ones;
 3. `felformula.py` should be able to located by searching in START menu;
 4. Uninstall everything:
-  4.1 Uninstall `felapps` by double clicking [uninstall_felapps.bat](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/uninstall_felapps.bat);
-  4.2 Uninstall `Python` and `wxPython` from Control Panel.
+* Uninstall `felapps` by double clicking [uninstall_felapps.bat](https://raw.githubusercontent.com/archman/felapps/win32/felapps4win32/uninstall_felapps.bat);
+* Uninstall `Python` and `wxPython` from Control Panel.
   
